@@ -6,136 +6,39 @@
     <meta name="description" content="KeynaCare - Compassionate Mental Health & Wellness">
     <title>KeynaCare</title>
     <style>
-        /* Basic Reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        /* Reset and basics */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; background: #fdf6f0; color: #333; }
+        html { scroll-behavior: smooth; } /* Smooth scrolling */
 
-        body {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            background: #fdf6f0;
-            color: #333;
-        }
+        /* Navigation */
+        nav { background: #ff6b6b; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        nav a { color: white; text-decoration: none; margin-left: 1.5rem; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
 
-        /* Navigation Bar */
-        nav {
-            background: #ff6b6b;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 1.5rem;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        /* Header Section */
-        header {
-            text-align: center;
-            padding: 6rem 2rem;
-            background: #ffe3e0;
-        }
-
-        header h1 {
-            font-size: 3rem;
-            color: #ff6b6b;
-            margin-bottom: 1rem;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            color: #555;
-            margin-bottom: 2rem;
-        }
-
-        .btn {
-            display: inline-block;
-            background: #ff6b6b;
-            color: white;
-            padding: 0.7rem 1.5rem;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            background: #e85c5c;
-        }
+        /* Header */
+        header { text-align: center; padding: 6rem 2rem; background: #ffe3e0; }
+        header h1 { font-size: 3rem; color: #ff6b6b; margin-bottom: 1rem; }
+        header p { font-size: 1.2rem; color: #555; margin-bottom: 2rem; }
+        .btn { display: inline-block; background: #ff6b6b; color: white; padding: 0.7rem 1.5rem; text-decoration: none; border-radius: 8px; font-weight: bold; transition: 0.3s; }
+        .btn:hover { background: #e85c5c; }
 
         /* Sections */
-        section {
-            padding: 4rem 2rem;
-            max-width: 1000px;
-            margin: auto;
-        }
+        section { padding: 4rem 2rem; max-width: 1000px; margin: auto; }
+        section h2 { text-align: center; margin-bottom: 2rem; color: #ff6b6b; font-size: 2rem; }
+        section p { text-align: center; color: #555; font-size: 1.1rem; }
 
-        section h2 {
-            text-align: center;
-            margin-bottom: 2rem;
-            color: #ff6b6b;
-            font-size: 2rem;
-        }
+        /* Services cards */
+        .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 250px; text-align: center; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card h3 { color: #ff6b6b; margin-bottom: 1rem; }
 
-        section p {
-            text-align: center;
-            color: #555;
-            font-size: 1.1rem;
-        }
-
-        /* Cards for services */
-        .services {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            width: 250px;
-            text-align: center;
-            transition: transform 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-        }
-
-        .card h3 {
-            color: #ff6b6b;
-            margin-bottom: 1rem;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background: #ff6b6b;
-            color: white;
-        }
+        /* Footer */
+        footer { text-align: center; padding: 2rem; background: #ff6b6b; color: white; }
 
         /* Responsive */
-        @media(max-width:768px){
-            .services {
-                flex-direction: column;
-                align-items: center;
-            }
-        }
+        @media(max-width:768px){ .services { flex-direction: column; align-items: center; } }
     </style>
 </head>
 <body>
