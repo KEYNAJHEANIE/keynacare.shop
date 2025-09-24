@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KeynaCare - Compassionate Mental Health & Wellness">
+    <title>KeynaCare</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            background: #fdf6f0;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #ff6b6b;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding: 6rem 2rem;
+            background: #ffe3e0;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #ff6b6b;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e85c5c;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #ff6b6b;
+            font-size: 2rem;
+        }
+
+        section p {
+            text-align: center;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        /* Cards for services */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #ff6b6b;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #ff6b6b;
+            color: white;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><strong>KeynaCare</strong></div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>Welcome to KeynaCare</h1>
+        <p>Compassionate mental health support, tailored to you. Feel safe, heard, and understood.</p>
+        <a href="#services" class="btn">Our Services</a>
+    </header>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Individual Therapy</h3>
+                <p>Personalized sessions to help you navigate life’s challenges and build resilience.</p>
+            </div>
+            <div class="card">
+                <h3>Child & Adolescent Support</h3>
+                <p>Helping children and teens thrive emotionally, socially, and academically.</p>
+            </div>
+            <div class="card">
+                <h3>Workshops & Consultations</h3>
+                <p>Professional guidance for schools, NGOs, and organizations to support mental wellness.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Reach out today for a consultation or any questions. <br>Email: <a href="mailto:hello@keynacare.com">hello@keynacare.com</a></p>
+    </section>
+
+    <footer>
+        &copy; 2025 KeynaCare. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
